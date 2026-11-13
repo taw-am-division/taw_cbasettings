@@ -303,7 +303,7 @@ ace_maptools_rotateModifierKey = 1;
 // ACE Medical
 force force ace_medical_ai_enabledFor = 0;
 force force ace_medical_ai_requireItems = 0;
-force force ace_medical_AIDamageThreshold = 1.1;
+force force ace_medical_AIDamageThreshold = 0.95;
 force force ace_medical_alternateArmorPenetration = true;
 force force ace_medical_bleedingCoefficient = 0.42;
 force force ace_medical_blood_bloodLifetime = 900;
