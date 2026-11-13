@@ -2850,3 +2850,41 @@ force zhc_stat_DebugRPTForm = 0;
 force zhc_stat_EnableFPSCounter = true;
 force zhc_stat_MapFpsPos = 0;
 force zhc_stat_RPTFreq = 15;
+
+// UH-60M
+force vtx_ace_viv_loadDistance = 15;
+force vtx_ace_viv_timeFactor = 1;
+vtx_uh60_anvishud_defaultMode = -1;
+vtx_uh60_anvishud_settingBrightness = 0.6;
+vtx_uh60_anvishud_settingColor = [0.082,0.608,0.039];
+vtx_uh60_flir_setting_AimSlewBlockMouse = true;
+vtx_uh60_flir_setting_AimSlewSpeed = 1;
+vtx_uh60_flir_setting_AimXFactor = 1;
+ vtx_uh60_flir_setting_animateTurret = true;
+vtx_uh60_flir_setting_KeySlewSpeed = 1;
+vtx_uh60_flir_setting_KeyXFactor = 1;
+vtx_uh60_flir_setting_SlewDeadzone = 5;
+force vtx_uh60_flir_setting_syncDelay = 0.015;
+vtx_uh60_hoist_setting_useAttachScript = false;
+vtx_uh60_jvmf_defaults = true;
+vtx_uh60_sfmPlus_showDamageHints = true;
+vtx_uh60_sfmPlusStabilatorEnabled = 1;
+vtx_uh60_ui_showDebugMessages = false;
+vtx_uh60m_simpleCollective = true;
+vtx_uh60m_simpleStartup = true;
+
+// dzn MG Tripod
+force dzn_MG_Tripod_DeployedAimCoef = 0.1;
+force dzn_MG_Tripod_DeployedRecoilCoef = 0.1;
+force dzn_MG_Tripod_Enabled = true;
+force dzn_MG_Tripod_Enabled_CrouchGesture = true;
+force dzn_MG_Tripod_Enabled_ProneGesture = true;
+force dzn_MG_Tripod_Enabled_StandGesture = true;
+force dzn_MG_Tripod_FallbackToUniversal = false;
+
+// dzn Rifle Tripod
+force dzn_Rifle_Tripod_AllowedBipods = "";
+force dzn_Rifle_Tripod_AllowForAllBipods = true;
+force dzn_Rifle_Tripod_DeployedAimCoef = 0.1;
+force dzn_Rifle_Tripod_EnableAimCoef = true;
+force dzn_Rifle_Tripod_Enabled = true;
