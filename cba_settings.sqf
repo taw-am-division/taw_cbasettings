@@ -2073,11 +2073,10 @@ force force taw_aux_markers_HUD_AllowedVehicles = "[""Plane_Base_F"",""Helicopte
 taw_aux_markers_HUD_DefaultOpacity = 1;
 taw_aux_markers_HUD_DefaultSize = 1.13167;
 taw_aux_markers_HUD_Enabled = true;
-force force taw_aux_markers_HUD_HelmetList = "[""H_CrewHelmetHeli_B"",""H_PilotHelmetFighter_B"",""H_PilotHelmetHeli_B"",""rhsusf_hgu56p"",""RHS_jetpilot_usaf"",""rhsusf_ihadss""]";
-taw_aux_markers_HUD_MaxDistance = 7000;
+force force taw_aux_markers_HUD_HelmetList = "[""taw_aux_customs_helmet_support_helicrew_nfp_t"",""taw_aux_customs_helmet_support_helicrew_flecktarn"",""taw_aux_customs_helmet_support_helicrew_marpat_d"",""taw_aux_customs_helmet_support_helicrew_m05_snow"",""taw_aux_customs_helmet_support_helicrew_BLK"",""taw_aux_customs_helmet_support_helicrew_OLI"",""taw_aux_customs_helmet_support_helicrew_SND"",""taw_aux_customs_helmet_support_helipilot_nfp_t"",""taw_aux_customs_helmet_support_helipilot_flecktarn"",""taw_aux_customs_helmet_support_helipilot_marpat_d"",""taw_aux_customs_helmet_support_helipilot_m05_snow"",""taw_aux_customs_helmet_support_helipilot_BLK"",""taw_aux_customs_helmet_support_helipilot_OLI"",""taw_aux_customs_helmet_support_helipilot_SND"",""H_CrewHelmetHeli_B"",""H_PilotHelmetFighter_B"",""H_PilotHelmetHeli_B"",""rhsusf_hgu56p"",""RHS_jetpilot_usaf"",""rhsusf_ihadss""]";taw_aux_markers_HUD_MaxDistance = 7000;
 taw_aux_markers_HUD_Zeus = true;
 force force taw_aux_markers_RequiredGPSList = "[""ItemGPS"",""B_UavTerminal"",""O_UavTerminal"",""I_UavTerminal"",""C_UavTerminal"",""I_E_UavTerminal"",""ItemcTab"",""ItemAndroid"",""ItemMicroDAGR"",""ACE_DAGR"",""ACE_microDAGR""]";
-force force taw_aux_markers_RequiredRangefinderList = "[""Laserdesignator"", ""Rangefinder"", ""ACE_VectorDay"", ""ACE_Vector"", ""ACE_Yardage450"", ""ACE_MX2A""]";
+force force taw_aux_markers_RequiredRangefinderList = "[""Laserdesignator_04"",""Laserdesignator_03"",""Laserdesignator_01_khk_F"",""Laserdesignator"", ""Rangefinder"", ""ACE_VectorDay"", ""ACE_Vector"", ""ACE_Yardage450"", ""ACE_MX2A""]";
 taw_aux_markers_SelfMarking_Colour = "Default";
 force force taw_aux_markers_SelfMarking_Enabled = 1;
 taw_aux_markers_SelfMarking_Icon = "mil_box";
